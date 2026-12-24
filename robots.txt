@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grupocbtem.com.br/sitemap.xml
