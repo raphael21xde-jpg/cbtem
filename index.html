@@ -856,7 +856,7 @@ const hoje = p.day + '/' + p.month;
 if (['24/12', '25/12', '31/12', '1/1', '21/4', '1/5', '2/7', '7/9', '12/10', '2/11', '15/11', '20/11'].indexOf(hoje) >= 0) return { luz: '#F5A623', status: 'O horário pode mudar hoje. Confirme no WhatsApp.' };
 const dia = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday);
 const min = Number(p.hour) * 60 + Number(p.minute);
-const turno = (d) => d === 0 ? null : d === 6 ? [450, 720] : [abre, 1080];
+const turno = (d) => d === 0 ? null : d === 6 ? [abre, 720] : [abre, 1080];
 const hora = (m) => Math.floor(m / 60) + 'h' + (m % 60 ? String(m % 60).padStart(2, '0') : '');
 const t = turno(dia);
 if (t && min >= t[0] && min < t[1]) return { luz: '#3DDC74', status: 'Aberta agora, até as ' + hora(t[1]) };
